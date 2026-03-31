@@ -1,81 +1,51 @@
 ---
 layout: page
-title: "Licenses"
+title: "Licenças"
 ---
-## Instructional Material
 
-All Software Carpentry, Data Carpentry, and Library Carpentry instructional material is
-made available under the [Creative Commons Attribution
-license][cc-by-human]. The following is a human-readable summary of
-(and not a substitute for) the [full legal text of the CC BY 4.0
-license][cc-by-legal].
+## Material Didático
 
-You are free:
+Todo o material didático do Software Carpentry, Data Carpentry e Library Carpentry é disponibilizado sob a licença [Creative Commons Attribution][cc-by-human].
+A seguir está um resumo em linguagem acessível (e não um substituto) do [texto legal completo da licença CC BY 4.0][cc-by-legal].
 
-* to **Share**---copy and redistribute the material in any medium or format
-* to **Adapt**---remix, transform, and build upon the material
+Você tem liberdade para:
 
-for any purpose, even commercially.
+- **Compartilhar** — copiar e redistribuir o material em qualquer meio ou formato
+- **Adaptar** — remixar, transformar e criar a partir do material
 
-The licensor cannot revoke these freedoms as long as you follow the
-license terms.
+para qualquer finalidade, inclusive comercial.
 
-Under the following terms:
+O licenciante não pode revogar essas liberdades, desde que você siga os termos da licença.
 
-* **Attribution**---You must give appropriate credit by:
-  - mentioning that your work is derived from work that is
-    Copyright © Software Carpentry, Data Carpentry, Library Carpentry,
-    or The Carpentries.
-  - where practical, linking to the respective lesson program website
-    (https://software-carpentry.org/, https://datacarpentry.org, https://librarycarpentry.org, or
-    https://carpentries.org), provide a [link to the license][cc-by-human]
-  - and indicate if changes were made. You may do so in any reasonable manner, but not in any way
-    that suggests the licensor endorses you or your use.
+Sob as seguintes condições:
 
-**No additional restrictions**---You may not apply legal terms or
-technological measures that legally restrict others from doing
-anything the license permits.  With the understanding that:
+- **Atribuição** — Você deve dar o devido crédito:
+  - mencionando que seu trabalho é derivado de material com direitos autorais de Software Carpentry, Data Carpentry, Library Carpentry ou The Carpentries
+  - sempre que possível, incluindo um link para o respectivo site do programa (https://software-carpentry.org/, https://datacarpentry.org, https://librarycarpentry.org ou https://carpentries.org), além de fornecer um [link para a licença][cc-by-human]
+  - indicando se modificações foram realizadas. Isso pode ser feito de qualquer forma razoável, desde que não sugira que o licenciante apoia você ou o uso feito do material
 
-Notices:
+- **Sem restrições adicionais** — Você não pode aplicar termos legais ou medidas tecnológicas que restrinjam legalmente outras pessoas de fazer qualquer coisa permitida pela licença.
 
-* You do not have to comply with the license for elements of the
-  material in the public domain or where your use is permitted by an
-  applicable exception or limitation.
-* No warranties are given. The license may not give you all of the
-  permissions necessary for your intended use. For example, other
-  rights such as publicity, privacy, or moral rights may limit how you
-  use the material.
+Com o entendimento de que:
+
+Avisos:
+
+- Você não precisa cumprir a licença para partes do material que estejam em domínio público ou cujo uso seja permitido por exceções ou limitações legais aplicáveis
+- Nenhuma garantia é fornecida. A licença pode não conceder todas as permissões necessárias para o uso pretendido. Por exemplo, outros direitos, como direitos de imagem, privacidade ou direitos morais, podem limitar a forma como você utiliza o material
 
 ## Software
 
-Except where otherwise noted, the example programs and other software
-provided by Software Carpentry and Data Carpentry are made available under the
-[OSI][osi]-approved
-[MIT license][mit-license].
+Exceto quando indicado de outra forma, os programas de exemplo e outros softwares fornecidos pelo Software Carpentry e Data Carpentry são disponibilizados sob a licença [MIT][mit-license], aprovada pela [OSI][osi].
 
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
+É concedida permissão, gratuitamente, a qualquer pessoa que obtenha uma cópia deste software e dos arquivos de documentação associados (o "Software"), para utilizar o Software sem restrições, incluindo, sem limitação, os direitos de usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias do Software, bem como permitir que pessoas a quem o Software seja fornecido façam o mesmo, sujeitas às seguintes condições:
 
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
+O aviso de direitos autorais acima e este aviso de permissão devem ser incluídos em todas as cópias ou partes substanciais do Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, MAS NÃO SE LIMITANDO ÀS GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UMA FINALIDADE ESPECÍFICA E NÃO INFRAÇÃO. EM NENHUM CASO OS AUTORES OU DETENTORES DOS DIREITOS AUTORAIS SERÃO RESPONSÁVEIS POR QUALQUER REIVINDICAÇÃO, DANO OU OUTRA RESPONSABILIDADE, SEJA EM UMA AÇÃO DE CONTRATO, DELITO OU OUTRO, DECORRENTE DE, OU RELACIONADA COM O SOFTWARE OU O USO OU OUTRAS INTERAÇÕES COM O SOFTWARE.
 
-## Trademark
+## Marca Registrada
 
-"The Carpentries", "Software Carpentry", "Library Carpentry", "Data Carpentry" and their respective logos are
-registered trademarks of [The Carpentries Inc][the-carpentries].
+"The Carpentries", "Software Carpentry", "Library Carpentry", "Data Carpentry" e seus respectivos logotipos são marcas registradas da [The Carpentries Inc][the-carpentries].
 
 [cc-by-human]: https://creativecommons.org/licenses/by/4.0/
 [cc-by-legal]: https://creativecommons.org/licenses/by/4.0/legalcode

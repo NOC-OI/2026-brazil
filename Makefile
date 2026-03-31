@@ -6,7 +6,8 @@ MAKEFILES=Makefile $(wildcard *.mk)
 JEKYLL=bundle config set --local path .vendor/bundle && bundle install && bundle update && bundle exec jekyll
 PARSER=bin/markdown_ast.rb
 DST=_site
-
+PORT ?= 4000
+HOST ?= 127.0.0.1
 # Find Docker
 DOCKER := $(shell which docker 2>/dev/null)
 
@@ -45,7 +46,7 @@ endif
 
 ## * serve            : render website and run a local server
 serve : lesson-md index.md
-	${JEKYLL} serve
+	${JEKYLL} serve --host ${HOST} --port ${PORT}
 
 ## * site             : build website but do not run a server
 site : lesson-md index.md
