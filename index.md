@@ -253,23 +253,6 @@ special instructions.
 
 <hr/>
 
-{% comment%}
-CODE OF CONDUCT
-{% endcomment %}
-
-<h2 id="code-of-conduct">Código de Conduta</h2>
-
-<p>
-Todos os participantes das atividades da Carpentries devem seguir o <a href="https://docs.carpentries.org/policies/coc/">Código de Conduta</a>. Este documento também descreve como relatar um incidente, se necessário.
-</p>
-
-<p class="text-center">
-  <a href="https://goo.gl/forms/KoUfO53Za3apOuOK2">
-    <button type="button" class="btn btn-info">Reportar Incidente</button>
-  </a>
-</p>
-<hr/>
-
 {% comment %}
 Collaborative Notes
 
@@ -409,3 +392,20 @@ to obtain the software and data you will need to follow the lesson.
 <p>
   Para participar deste workshop, você precisará de um navegador web atualizado. Quaisquer outras instruções de configuração serão enviadas por e-mail para você antes do workshop.
 </p>
+
+{% comment%}
+CODE OF CONDUCT
+{% endcomment %}
+
+<h2 id="code-of-conduct">Código de Conduta</h2>
+
+<p>
+Todos os participantes das atividades da Carpentries devem seguir o <a href="https://docs.carpentries.org/policies/coc/">Código de Conduta</a>. Este documento também descreve como relatar um incidente, se necessário.
+</p>
+
+<p class="text-center">
+  <a href="https://goo.gl/forms/KoUfO53Za3apOuOK2">
+    <button type="button" class="btn btn-info">Reportar Incidente</button>
+  </a>
+</p>
+<hr/>
