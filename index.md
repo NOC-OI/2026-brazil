@@ -82,6 +82,11 @@ registration box below, please check your adblocker settings.</strong>
 </script>
 {% endif %}
 
+<p id="about-this-workshop">
+  <strong>INSCRIÇÕES AINDA NÃO ESTÃO DISPONÍVEIS:</strong>
+  Este curso está programado para ocorrer de 01 a 03 de Setembro de 2026. As inscrições estarão abertas em breve.
+</p>
+
 <h2 id="general">Informações Gerais</h2>
 
 {% comment %}
