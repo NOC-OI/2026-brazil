@@ -3,7 +3,7 @@ layout: workshop # DON'T CHANGE THIS.
 # More detailed instructions (including how to fill these variables for an
 # online workshop) are available at
 # https://carpentries.github.io/workshop-template/customization/index.html
-venue: "Instituto Nacional de Pesquisas Oceânicas (INPO)" # brief name of the institution that hosts the workshop without address (e.g., "Euphoric State University")
+venue: "Instituto Nacional de Pesquisas Oceânicas" # brief name of the institution that hosts the workshop without address (e.g., "Euphoric State University")
 address: "R. Aloísio Teixeira, 278 - Cidade Universitária, Rio de Janeiro" # full street address of workshop (e.g., "Room A, 123 Forth Street, Blimingen, Euphoria"), videoconferencing URL, or 'online'
 country: "br" # lowercase two-letter ISO country code such as "fr" (see https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes) for the institution that hosts the workshop
 language: "pt" # lowercase two-letter ISO language code such as "fr" (see https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the workshop
@@ -82,9 +82,17 @@ registration box below, please check your adblocker settings.</strong>
 </script>
 {% endif %}
 
-<p id="about-this-workshop">
+<!-- <p id="about-this-workshop">
   <strong>INSCRIÇÕES AINDA NÃO ESTÃO DISPONÍVEIS:</strong>
   Este curso está programado para ocorrer de 01 a 03 de Setembro de 2026. As inscrições estarão abertas em breve.
+</p> -->
+
+<p id="about-this-workshop">
+  <strong>INSCRIÇÕES ABERTAS:</strong>
+  Para registrar interesse no curso, por favor preencha o <strong><a href="https://forms.cloud.microsoft/e/tQ7TYW1KBQ">formulário de inscrição</a></strong> até o dia 15 de Junho de 2026.
+</p>
+<p id="about-this-workshop">
+  Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso. Os selecionados receberão um email de confirmação até o dia 01 de Julho de 2026.
 </p>
 
 <h2 id="general">Informações Gerais</h2>
@@ -191,7 +199,7 @@ Modify the block below if there are any special requirements.
 <p id="requirements">
   <strong>Pré-requisitos:</strong>
   Não é necessário conhecimento prévio em computação em nuvem ou formatos cloud-native.
-  No entanto, o curso será ministrado em Python, sendo recomendado que os participantes tenham familiaridade básica com a linguagem (loops, funções, uso de bibliotecas como NumPy e xarray).
+  No entanto, o curso será ministrado em Python, sendo recomendado que os participantes tenham boa familiaridade com a linguagem (loops, funções, uso de bibliotecas NumPy e xarray).
 </p>
 
 <p>
