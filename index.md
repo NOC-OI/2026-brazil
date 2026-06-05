@@ -105,7 +105,7 @@ the pitch.
 {% endcomment %}
 
 <p id="about-this-workshop">
-  <strong>Sobre este workshop:</strong>
+  <strong>Sobre este curso:</strong>
   Este curso aborda o workflow completo para modernização de dados científicos n-dimensionais utilizados em oceanografia, clima e meteorologia.
   Os participantes aprenderão como migrar dados de formatos tradicionais, como NetCDF, para formatos cloud-native como Zarr e VirtualiZarr,
   permitindo acesso eficiente e escalável a dados em escala de múltiplos terabytes.
@@ -115,17 +115,17 @@ the pitch.
   O curso cobre todo o pipeline de dados, incluindo estratégias de armazenamento em object storage,
   conversão de dados, processamento paralelo utilizando ferramentas como Dask,
   e acesso e visualização eficiente dos dados na nuvem.
-  Ao final do workshop, os participantes terão uma compreensão prática de como construir workflows modernos,
+  Ao final do curso, os participantes terão uma compreensão prática de como construir workflows modernos,
   escaláveis e reproduzíveis para análise de grandes volumes de dados ambientais.
 </p>
 
 <p id="course-notes">
-  <strong>Notas do Curso:</strong> O material do curso, incluindo exemplos e notebooks, estará disponível em pagina especialmente dedicada a este workshop no repositório do projeto no GitHub. Os participantes receberão um link para acessar o material antes do início do curso.
+  <strong>Notas do Curso:</strong> O material do curso, incluindo exemplos e notebooks, estará disponível em pagina especialmente dedicada a este curso no repositório do projeto no GitHub. Os participantes receberão um link para acessar o material antes do início do curso.
 </p>
 
 <p id="who-can-attend">
   <strong>Quem pode participar?:</strong>
-  Este workshop é destinado a pesquisadores, cientistas de dados e engenheiros que trabalham com dados de oceanografia, clima, meteorologia ou outras áreas relacionadas.
+  Este curso é destinado a pesquisadores, cientistas de dados e engenheiros que trabalham com dados de oceanografia, clima, meteorologia ou outras áreas relacionadas.
 
 É especialmente relevante para quem precisa lidar com grandes volumes de dados (gigabytes a terabytes) e deseja modernizar seus fluxos de trabalho utilizando tecnologias cloud-native.
 
@@ -154,7 +154,7 @@ address.
 <p id="where">
   <strong>Onde:</strong>
   {{page.address}}.
-  Siga as instruções a seguir para chegar ao local do workshop:
+  Siga as instruções a seguir para chegar ao local do curso:
   <a href="//www.openstreetmap.org/?mlat={{page.latitude}}&mlon={{page.longitude}}&zoom=16">OpenStreetMap</a>
   or
   <a href="//maps.google.com/maps?q={{page.latitude}},{{page.longitude}}">Google Maps</a>.
@@ -167,7 +167,7 @@ address.
 <p id="where">
   <strong>Onde:</strong>
   online em <a href="{{page.address}}">{{page.address}}</a>.
-  Se você precisar de uma senha ou outras informações para acessar o treinamento, o instrutor passará essas informações para você antes do workshop.
+  Se você precisar de uma senha ou outras informações para acessar o treinamento, o instrutor passará essas informações para você antes do curso.
 </p>
 {% elsif online == "true_private" %}
 <p id="where">
@@ -238,13 +238,13 @@ Display the contact email address set in the configuration file.
 </p>
 
 <p id="roles">
-  <strong>Papeis nos Workshops:</strong>
-  Para aprender mais sobre os papéis nos workshops (quem fará o quê), consulte
-<a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">nossa FAQ de Workshops (em inglês)</a>.
+  <strong>Papeis nos Cursos:</strong>
+  Para aprender mais sobre os papéis nos cursos (quem fará o quê), consulte
+<a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">nossa FAQ de Cursos (em inglês)</a>.
 </p>
 
 <p>
-<strong><a href="https://carpentries.org">The Carpentries:</a></strong> O projeto The Carpentries compreende uma comunidade de Instrutores, ajudantes, mantenedores e outros. Cada um desses papéis tem responsabilidades específicas para garantir que o workshop seja uma experiência positiva para todos os participantes.
+<strong><a href="https://carpentries.org">The Carpentries:</a></strong> O projeto The Carpentries compreende uma comunidade de Instrutores, ajudantes, mantenedores e outros. Cada um desses papéis tem responsabilidades específicas para garantir que o curso seja uma experiência positiva para todos os participantes.
 </p>
 
 {% comment %}
@@ -256,7 +256,7 @@ special instructions.
 
 <p id="accessibility">
   <strong>Acessibilidade:</strong>
-  Nos comprometemos a tornar este workshop acessível para todos.
+  Nos comprometemos a tornar este curso acessível para todos.
 </p>
 <p>Nos dedicamos a fornecer um ambiente de aprendizado positivo e acessível para todos.
   Não exigimos que os participantes forneçam documentação de deficiências ou divulguem quaisquer informações pessoais desnecessárias.
@@ -331,7 +331,7 @@ how one of these schedule tables is constructed.
 {% endcomment %}
 
 {% if site.pilot %}
-O material a ser ensinado neste workshop está sendo pilotado e um cronograma preciso ainda não foi estabelecido. O workshop incluirá intervalos regulares. Por favor, <a href="mailto:{{page.email}}">entre em contato com os organizadores do workshop</a> se você quiser mais informações sobre o cronograma planejado.
+O material a ser ensinado neste curso está sendo pilotado e um cronograma preciso ainda não foi estabelecido. O curso incluirá intervalos regulares. Por favor, <a href="mailto:{{page.email}}">entre em contato com os organizadores do curso</a> se você quiser mais informações sobre o cronograma planejado.
 {% endif %}
 
 <hr/>
@@ -403,7 +403,7 @@ to obtain the software and data you will need to follow the lesson.
 {% endcomment %}
 
 <p>
-  Para participar deste workshop, você precisará de um navegador web atualizado. Quaisquer outras instruções de configuração serão enviadas por e-mail para você antes do workshop.
+  Para participar deste curso, você precisará de um navegador web atualizado. Quaisquer outras instruções de configuração serão enviadas por e-mail para você antes do curso.
 </p>
 
 {% comment%}
