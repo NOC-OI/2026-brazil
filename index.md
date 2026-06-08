@@ -83,17 +83,12 @@ registration box below, please check your adblocker settings.</strong>
 {% endif %}
 
 <p id="about-this-workshop">
-  <strong>INSCRIÇÕES AINDA NÃO ESTÃO DISPONÍVEIS:</strong>
-  Este curso está programado para ocorrer de 01 a 03 de Setembro de 2026. As inscrições estarão abertas em breve.
-</p>
-
-<!-- <p id="about-this-workshop">
-  <strong>INSCRIÇÕES ABERTAS:</strong>
-  Para registrar interesse no curso, por favor preencha o <strong><a href="https://forms.cloud.microsoft/e/tQ7TYW1KBQ">formulário de inscrição</a></strong> até o dia 15 de Junho de 2026.
+  <strong>INSCRIÇÕES ABERTAS DE 11 DE JUNHO A 3 DE JULHO, COM DIVULGAÇÃO DOS
+  SELECIONADOS PREVISTA PARA ATÉ 17 DE JULHO: <a href="https://forms.gle/qUQd3iytZQKPvY3j6" target="_blank">FORMULÁRIO DE INSCRIÇÃO</a></strong>
 </p>
 <p id="about-this-workshop">
-  Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso. Os selecionados receberão um email de confirmação até o dia 01 de Julho de 2026.
-</p> -->
+  Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso.
+</p>
 
 <h2 id="general">Informações Gerais</h2>
 
@@ -216,6 +211,11 @@ CONTACT EMAIL ADDRESS
 
 Display the contact email address set in the configuration file.
 {% endcomment %}
+
+<p id="contact">
+  <strong>Inscrição:</strong>
+  Para se inscrever, por favor preencha o <a href="https://forms.gle/qUQd3iytZQKPvY3j6" target="_blank">formulário de inscrição</a> até o dia 3 de Julho de 2026. Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso. Os selecionados receberão um email de confirmação até o dia 17 de Julho de 2026.
+</p>
 
 <p id="contact">
   <strong>Contato:</strong>
