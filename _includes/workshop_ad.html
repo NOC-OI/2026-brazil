@@ -19,7 +19,7 @@
     </a> -->
     <div class="col-md-10 col-md-offset-1">
       {% unless site.title == "Workshop Title" or site.title == "" %}
-      <h1>{{site.title}}</h1>
+      <h1>{{ page.title | default: site.title }}</h1>
       {% endunless %}
       <div class="flex">
         <img class="navbar-logo" src="{{ relative_root_path }}{% link /assets/img/inpo_logo.png %}" alt="INPO Logo" />
@@ -37,7 +37,7 @@
         </div>
 <div class="flex">
   <p class="instructor-line">
-    <strong>Instrutor:</strong>
+    <strong>{% if page.language == "en" %}Instructor{% else %}Instrutor{% endif %}:</strong>
     <span>{{ page.instructor | join: ', ' }}</span>
   </p>
   <span class="instructor-links flex">
@@ -65,7 +65,7 @@
 
   {% if page.helper %}
     <p>
-      <strong>Ajudantes:</strong>
+      <strong>{% if page.language == "en" %}Helpers{% else %}Ajudantes{% endif %}:</strong>
       {{ page.helper | join: ', ' }}
     </p>
   {% endif %}

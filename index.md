@@ -87,8 +87,8 @@ registration box below, please check your adblocker settings.</strong>
 {% endif %}
 
 <p id="about-this-workshop">
-  <strong>INSCRIÇÕES ABERTAS DE 11 DE JUNHO A 3 DE JULHO, COM DIVULGAÇÃO DOS
-  SELECIONADOS PREVISTA ATÉ 17 DE JULHO: <a href="https://forms.gle/qUQd3iytZQKPvY3j6" target="_blank">FORMULÁRIO DE INSCRIÇÃO</a></strong>
+  <strong>INSCRIÇÕES ENCERRADAS EM 3 DE JULHO. DIVULGAÇÃO DOS
+  SELECIONADOS PREVISTA ATÉ 17 DE JULHO</strong>
 </p>
 <p id="about-this-workshop">
   Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso.

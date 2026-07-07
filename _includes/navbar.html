@@ -4,6 +4,7 @@
 
 {% include gh_variables.html %}
 {% include manual_episode_order.html %}
+{% assign current_language = page.language | default: "pt" %}
 
 <nav class="navbar navbar-default">
   <div class="container-fluid">
@@ -49,7 +50,16 @@
       <ul class="nav navbar-nav">
 
 	{% comment %} Always show code of conduct. {% endcomment %}
-        <li><a href="{{ relative_root_path }}{% link CODE_OF_CONDUCT.md %}">Código de Conduta</a></li>
+        <li><a href="{{ relative_root_path }}{% link CODE_OF_CONDUCT.md %}">{% if current_language == "en" %}Code of Conduct{% else %}Código de Conduta{% endif %}</a></li>
+        <li class="dropdown">
+          <a href="{{ relative_root_path }}/" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+            {% if current_language == "en" %}Language{% else %}Idioma{% endif %} <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li{% if current_language == "pt" %} class="active"{% endif %}><a href="{{ relative_root_path }}{% link index.md %}">Português</a></li>
+            <li{% if current_language == "en" %} class="active"{% endif %}><a href="{{ relative_root_path }}/en/">English</a></li>
+          </ul>
+        </li>
 
         {% if site.kind == "lesson" %}
 	{% comment %} Show setup instructions. {% endcomment %}
@@ -96,7 +106,7 @@
 	{% endif %}
 
 	{% comment %} Always show license. {% endcomment %}
-        <li><a href="{{ relative_root_path }}{% link LICENSE.md %}">Licença</a></li>
+        <li><a href="{{ relative_root_path }}{% link LICENSE.md %}">{% if current_language == "en" %}License{% else %}Licença{% endif %}</a></li>
       </ul>
       <form class="navbar-form navbar-right" role="search" id="search" onsubmit="google_search(); return false;">
         <div class="form-group">
