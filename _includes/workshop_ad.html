@@ -22,8 +22,12 @@
       <h1>{{ page.title | default: site.title }}</h1>
       {% endunless %}
       <div class="flex">
-        <img class="navbar-logo" src="{{ relative_root_path }}{% link /assets/img/inpo_logo.png %}" alt="INPO Logo" />
-        <h2>{{page.venue}}</h2>
+        <a href="https://inpo.org.br" target="_blank" rel="noopener noreferrer">
+          <img class="navbar-logo" src="{{ relative_root_path }}{% link /assets/img/inpo_logo.png %}" alt="INPO Logo" />
+        </a>
+        <a href="https://inpo.org.br" target="_blank" rel="noopener noreferrer">
+          <h2>{{page.venue}}</h2>
+        </a>
       </div>
       <div class="row">
         <div class="col-md-6">

@@ -86,12 +86,11 @@ registration box below, please check your adblocker settings.</strong>
 </script>
 {% endif %}
 
-<p id="about-this-workshop">
-  <strong>INSCRIÇÕES ENCERRADAS EM 3 DE JULHO. DIVULGAÇÃO DOS
-  SELECIONADOS PREVISTA ATÉ 17 DE JULHO</strong>
+<p id="about-this-workshop" style="color: red;">
+  <strong>INSCRIÇÕES ENCERRADAS EM 3 DE JULHO. OS CANDIDATOS SELECIONADOS JÁ FORAM CONTATADOS.</strong>
 </p>
-<p id="about-this-workshop">
-  Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso.
+<p id="about-this-workshop" style="color: red;">
+  Os participantes foram selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso.
 </p>
 
 <h2 id="general">Informações Gerais</h2>
@@ -104,13 +103,10 @@ the pitch.
 {% endcomment %}
 
 <p id="about-this-workshop">
-  <strong>Sobre este curso:</strong>
+  <strong>SOBRE ESTE CURSO:</strong>
   Este curso aborda o workflow completo para modernização de dados científicos n-dimensionais utilizados em oceanografia, clima e meteorologia.
   Os participantes aprenderão como migrar dados de formatos tradicionais, como NetCDF, para formatos cloud-native como Zarr e VirtualiZarr,
   permitindo acesso eficiente e escalável a dados em escala de múltiplos terabytes.
-</p>
-
-<p>
   O curso cobre todo o pipeline de dados, incluindo estratégias de armazenamento em object storage,
   conversão de dados, processamento paralelo utilizando ferramentas como Dask,
   e acesso e visualização eficiente dos dados na nuvem.
@@ -119,11 +115,11 @@ the pitch.
 </p>
 
 <p id="course-notes">
-  <strong>Notas do Curso:</strong> O material do curso, incluindo exemplos e notebooks, estará disponível em pagina especialmente dedicada a este curso no repositório do projeto no GitHub. Os participantes receberão um link para acessar o material antes do início do curso.
+  <strong>NOTAS DO CURSO:</strong> O material do curso, incluindo exemplos e notebooks, estará disponível em pagina especialmente dedicada a este curso no repositório do projeto no GitHub. Os participantes receberão um link para acessar o material antes do início do curso.
 </p>
 
 <p id="who-can-attend">
-  <strong>Quem pode participar?:</strong>
+  <strong>QUEM PODE PARTICIPAR?:</strong>
   Este curso é destinado a pesquisadores, cientistas de dados e engenheiros que trabalham com dados de oceanografia, clima, meteorologia ou outras áreas relacionadas.
 
 É especialmente relevante para quem precisa lidar com grandes volumes de dados (gigabytes a terabytes) e deseja modernizar seus fluxos de trabalho utilizando tecnologias cloud-native.
@@ -151,7 +147,10 @@ address.
 {% if page.latitude and page.longitude and online == "false" %}
 
 <p id="where">
-  <strong>Onde:</strong>
+  <strong>ONDE:</strong>
+</p>
+<p id="where">
+  <strong>Presencial:</strong>
   {{page.address}}.
   Siga as instruções a seguir para chegar ao local do curso:
   <a href="//www.openstreetmap.org/?mlat={{page.latitude}}&mlon={{page.longitude}}&zoom=16">OpenStreetMap</a>
@@ -162,16 +161,8 @@ address.
     <a href="https://what3words.com/{{page.what3words}}">///{{page.what3words}}</a>.
   {%endif %}
 </p>
-{% elsif online == "true_public" %}
 <p id="where">
-  <strong>Onde:</strong>
-  online em <a href="{{page.address}}">{{page.address}}</a>.
-  Se você precisar de uma senha ou outras informações para acessar o treinamento, o instrutor passará essas informações para você antes do curso.
-</p>
-{% elsif online == "true_private" %}
-<p id="where">
-  <strong>Onde:</strong> Este treinamento será realizado online.
-  Os instrutores fornecerão as informações necessárias para você se conectar a esta reunião.
+  <strong>Participantes Online:</strong> Para os participantes online, será fornecido um link para a reunião virtual antes do início do curso.
 </p>
 {% endif %}
 
@@ -183,7 +174,7 @@ This block displays the date and links to Google Calendar.
 {% if page.humandate %}
 
 <p id="when">
-  <strong>Quando:</strong>
+  <strong>QUANDO:</strong>
   {{page.humandate}}; {{page.humantime}}
   {% include workshop_calendar.html %}
 </p>
@@ -196,19 +187,21 @@ Modify the block below if there are any special requirements.
 {% endcomment %}
 
 <p id="requirements">
-  <strong>Pré-requisitos:</strong>
+  <strong>PRÉ-REQUISITOS:</strong>
   Não é necessário conhecimento prévio em computação em nuvem ou formatos cloud-native.
-  No entanto, o curso será ministrado em Python, sendo recomendado que os participantes tenham boa familiaridade com a linguagem (loops, funções, uso de bibliotecas NumPy e xarray).
-</p>
-
-<p>
-  Os participantes também devem estar confortáveis com o uso de um terminal de linha de comando e ter experiência prévia com análise de dados científicos e formatos tradicionais como NetCDF ou GRIB.
+  No entanto, o curso será ministrado em Python, sendo recomendado que os participantes tenham boa familiaridade com a linguagem (loops, funções, uso de bibliotecas NumPy e xarray). Os participantes também devem estar confortáveis com o uso de um terminal de linha de comando e ter experiência prévia com análise de dados científicos e formatos tradicionais como NetCDF ou GRIB.
 </p>
 
 <p id="requirements">
-  <strong>Requisitos:</strong>
-  Os participantes devem trazer um laptop com acesso à internet. Toda a configuração necessária para o curso será feita em um ambiente de nuvem, portanto, não é necessário instalar software específico localmente.
+  <strong>REQUISITOS:</strong>
 </p>
+<p id="requirements">
+  <strong>Presencial:</strong> Os participantes devem trazer um laptop com acesso à internet. Toda a configuração necessária para o curso será feita em um ambiente de nuvem, portanto, não é necessário instalar software específico localmente.
+</p>
+<p id="requirements">
+  <strong>Participantes Online:</strong> Diferentemente da modalidade presencial, os participantes online utilizarão seus próprios computadores durante o curso. Será necessário instalar previamente algumas ferramentas de desenvolvimento, como Python, Jupyter e VS Code (ou equivalente), além de garantir uma conexão estável com a internet. Instruções detalhadas serão enviadas por e-mail antes do início do curso. De modo a garantir que todos os participantes estejam preparados, realizaremos <strong>duas sessões de configuração antes do início do curso (datas serão divulgadas em breve)</strong>. Nessas sessões, estaremos disponíveis para orientar a instalação e resolver eventuais problemas. Requisitos mínimos de hardware para os participantes online incluem: CPU Intel Core i5 ou superior, com pelo menos 4 núcleos; RAM de 16 GB como mínimo confortável para ciência de dados (32 GB é ótimo se você já trabalha com volumes grandes); e armazenamento com 512 GB ou mais, garantindo espaço para ambientes conda/venv, pacotes, cache e alguns datasets locais.
+</p>
+
 
 {% comment %}
 CONTACT EMAIL ADDRESS
@@ -217,12 +210,12 @@ Display the contact email address set in the configuration file.
 {% endcomment %}
 
 <p id="contact">
-  <strong>Inscrição:</strong>
-  Para se inscrever, por favor preencha o <a href="https://forms.gle/qUQd3iytZQKPvY3j6" target="_blank">formulário de inscrição</a> até o dia 3 de Julho de 2026. Os participantes serão selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso. Os selecionados receberão um email de confirmação até o dia 17 de Julho de 2026.
+  <strong>INSCRIÇÃO:</strong>
+  <strong style="color: red;">INSCRIÇÕES ENCERRADAS.</strong> Os participantes foram selecionados com base na instituição, disponibilidade e perfil do candidato, buscando garantir diversidade, inclusão e melhor aproveitamento do curso. Os selecionados receberam um email de confirmação no dia 17 de julho.
 </p>
 
 <p id="contact">
-  <strong>Contato:</strong>
+  <strong>CONTATO:</strong>
   Por favor, envie um email para
   {% if page.email %}
   {% for email in page.email %}
@@ -242,13 +235,13 @@ Display the contact email address set in the configuration file.
 </p>
 
 <p id="roles">
-  <strong>Papeis nos Cursos:</strong>
+  <strong>PAPEIS NOS CURSOS:</strong>
   Para aprender mais sobre os papéis nos cursos (quem fará o quê), consulte
 <a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">nossa FAQ de Cursos (em inglês)</a>.
 </p>
 
 <p>
-<strong><a href="https://carpentries.org">The Carpentries:</a></strong> O projeto The Carpentries compreende uma comunidade de Instrutores, ajudantes, mantenedores e outros. Cada um desses papéis tem responsabilidades específicas para garantir que o curso seja uma experiência positiva para todos os participantes.
+<strong><a href="https://carpentries.org">THE CARPENTRIES:</a></strong> O projeto The Carpentries compreende uma comunidade de Instrutores, ajudantes, mantenedores e outros. Cada um desses papéis tem responsabilidades específicas para garantir que o curso seja uma experiência positiva para todos os participantes.
 </p>
 
 {% comment %}
@@ -259,7 +252,7 @@ special instructions.
 {% endcomment %}
 
 <p id="accessibility">
-  <strong>Acessibilidade:</strong>
+  <strong>ACESSIBILIDADE:</strong>
   Nos comprometemos a tornar este curso acessível para todos.
 </p>
 <p>Nos dedicamos a fornecer um ambiente de aprendizado positivo e acessível para todos.
@@ -407,8 +400,26 @@ to obtain the software and data you will need to follow the lesson.
 {% endcomment %}
 
 <p>
-  Para participar deste curso, você precisará de um navegador web atualizado. Quaisquer outras instruções de configuração serão enviadas por e-mail para você antes do curso.
+  Para participantes presenciais, não é necessário instalar nenhum software específico localmente, pois toda a configuração necessária para o curso será feita em um ambiente de nuvem. No entanto, é recomendável que os participantes tragam um laptop com acesso à internet para acompanhar as atividades do curso.
 </p>
+<p>
+  Para participantes online, será necessário instalar previamente algumas ferramentas de desenvolvimento, como Python, Jupyter e VS Code (ou equivalente), além de garantir uma conexão estável com a internet. Instruções detalhadas serão enviadas por e-mail antes do início do curso. De modo a garantir que todos os participantes estejam preparados, realizaremos <strong>duas sessões de configuração antes do início do curso (datas serão divulgadas em breve)</strong>. Nessas sessões, estaremos disponíveis para orientar a instalação e resolver eventuais problemas.
+</p>
+
+
+<h2 id="setup">Nota para participantes online</h2>
+<p>
+  Gostaríamos de ser transparentes quanto ao formato do curso.
+  <br>
+  Como as atividades presenciais envolverão bastante interação, exercícios e acompanhamento individual, infelizmente não conseguiremos oferecer o mesmo nível de suporte em tempo real para quem estiver participando remotamente.
+  <br>
+  Mesmo assim, faremos o possível para incluir os participantes online durante todas as atividades. Eu estarei realizando bastante live coding durante o curso, explicando cada etapa do desenvolvimento, e farei o máximo possível para responder perguntas ao vivo. Mas acredito que talvez não consiga responder a todas as perguntas em tempo real, especialmente se houver muitas dúvidas simultaneamente.
+  <br>
+  Além disso, também estarei disponível antes do curso, durante as sessões de configuração, e após o curso para ajudar os participantes online sempre que possível.
+  <br>
+  Nosso objetivo é que todos consigam acompanhar o conteúdo e aproveitar ao máximo a experiência.
+</p>
+
 
 {% comment%}
 CODE OF CONDUCT
