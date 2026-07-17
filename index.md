@@ -413,9 +413,9 @@ to obtain the software and data you will need to follow the lesson.
   <br>
   Como as atividades presenciais envolverão bastante interação, exercícios e acompanhamento individual, infelizmente não conseguiremos oferecer o mesmo nível de suporte em tempo real para quem estiver participando remotamente.
   <br>
-  Mesmo assim, faremos o possível para incluir os participantes online durante todas as atividades. Eu estarei realizando bastante live coding durante o curso, explicando cada etapa do desenvolvimento, e farei o máximo possível para responder perguntas ao vivo. Mas acredito que talvez não consiga responder a todas as perguntas em tempo real, especialmente se houver muitas dúvidas simultaneamente.
+  Mesmo assim, faremos o possível para incluir os participantes online durante todas as atividades. Eu estarei realizando bastante live coding durante o curso, explicando cada etapa do desenvolvimento, e farei o máximo possível para responder perguntas ao vivo. Mas acredito que talvez não consiga responder a perguntas online durante o curso, especialmente se houver muitas dúvidas simultaneamente.
   <br>
-  Além disso, também estarei disponível antes do curso, durante as sessões de configuração, e após o curso para ajudar os participantes online sempre que possível.
+  Cabe ressaltar que também estaremos disponíveis antes do curso, durante as sessões de configuração, e após o curso para ajudar os participantes online sempre que possível.
   <br>
   Nosso objetivo é que todos consigam acompanhar o conteúdo e aproveitar ao máximo a experiência.
 </p>
