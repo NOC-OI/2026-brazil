@@ -2,11 +2,11 @@
 layout: workshop # DON'T CHANGE THIS.
 # More detailed instructions (including how to fill these variables for an
 # online workshop) are available at
-# https://carpentries.github.io/workshop-template/customization/index.html
+# [https://carpentries.github.io/workshop-template/customization/index.html](https://carpentries.github.io/workshop-template/customization/index.html)
 permalink: /en/
 title: "Cloud-Native Architectures and Modern Data Formats for Operational Oceanography, Climate, and Meteorology at Multi-Terabyte Scale."
-venue: "Instituto Nacional de Pesquisas Oceanicas"
-address: "R. Aloisio Teixeira, 278 - Cidade Universitaria, Rio de Janeiro"
+venue: "Instituto Nacional de Pesquisas Oceânicas"
+address: "R. Aloísio Teixeira, 278 - Cidade Universitária, Rio de Janeiro"
 country: "br"
 language: "en"
 latitude: "-22.865114561680915"
@@ -16,10 +16,10 @@ humantime: "9:00 - 17:30 UTC-3"
 startdate: 2026-09-01
 enddate: 2026-09-03
 instructor: ["Tobias Ferreira"]
-instructor_linkedin: https://www.linkedin.com/in/soutobias
-instructor_orcid: https://orcid.org/0000-0002-0888-9751
-instructor_github: https://github.com/soutobias
-instructor_lattes: http://lattes.cnpq.br/5294568191987804
+instructor_linkedin: ["https://www.linkedin.com/in/soutobias"]
+instructor_orcid: ["https://orcid.org/0000-0002-0888-9751"]
+instructor_github: ["https://github.com/soutobias"]
+instructor_lattes: ["http://lattes.cnpq.br/5294568191987804"]
 email: ["tobias.ferreira@noc.ac.uk"] # boxed, comma-separated list of contact email addresses for the host, lead instructor, or whoever else is handling questions, like ["marlyn.wescoff@example.org", "fran.bilas@example.org", "ruth.lichterman@example.org"]
 collaborative_notes: # optional: URL for the workshop collaborative notes, e.g. an Etherpad or Google Docs document (e.g., https://pad.carpentries.org/2015-01-01-euphoria)
 eventbrite: # optional: alphanumeric key for Eventbrite registration, e.g., "1234567890AB" (if Eventbrite is being used)
@@ -80,9 +80,9 @@ Edit the general explanatory paragraph below if you want to change
 the pitch.
 {% endcomment %}
 
-<h3 id="about-this-workshop">ABOUT THIS COURSE</h3>
+<h3 id="about-this-workshop">ABOUT THE <strong>Arq-Cloud</strong> COURSE</h3>
 <p id="about-this-workshop">
-  This course covers the complete workflow for modernizing n-dimensional scientific data used in oceanography, climate, and meteorology.
+  The <strong>Arq-Cloud</strong> course covers the complete workflow for modernizing n-dimensional scientific data used in oceanography, climate, and meteorology.
   Participants will learn how to migrate data from traditional formats, such as NetCDF, to cloud-native formats such as Zarr and VirtualiZarr,
   enabling efficient and scalable access to multi-terabyte datasets.
   The course covers the full data pipeline, including object storage strategies,
@@ -171,15 +171,11 @@ Modify the block below if there are any special requirements.
 
 <h3 id="requirements-presencial">REQUIREMENTS: IN-PERSON PARTICIPANTS</h3>
 
-
-<p id="requirements">
-  Participants must <strong>bring a laptop with internet access</strong>.
-  All the required setup for the course will be carried out in a cloud environment, so there is no need to install specific software locally.
-</p>
-
-
 <div class="alert" style="background-color: #e7f3fe; border-color: #b3d9ff; color: #003366;">
-  <h4><strong>Important Information for In-Person Participants</strong></h4>
+  <p><strong>
+    Participants must bring a laptop with internet access.
+    All setup required for the course will be carried out in a cloud environment, so no specific software needs to be installed locally.
+  </strong></p>
 
   <p>During the course, we will use the computational services and resources provided by <a href="https://www.jasmin.ac.uk/">JASMIN</a>. JASMIN is the UK system that provides computing resources for data analysis in environmental sciences.</p>
 
@@ -195,23 +191,19 @@ Modify the block below if there are any special requirements.
   </ul>
   <p>We highly recommend that in-person participants read this material before the course to align their prior knowledge and allow everyone to make the most of the workshop.</p>
 
-  <p><strong>Requirement for the Course Day:</strong> You should arrive on the course day (<strong>01 September, at 9:00 AM</strong>) with your JASMIN account already created and tested. As mentioned previously, instructions for creating this account will be sent by 21 August.</p>
+  <p><strong>PRE-COURSE QUESTIONNAIRE:</strong> Before the workshop, we would like to better understand your familiarity with the topics to be covered so that we can adapt the content and the time dedicated to each topic, making the workshop more suitable for participants' needs. The questionnaire also includes practical questions about course organization, such as dietary restrictions during the event and consent for photography and image use. We have therefore prepared this questionnaire: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Please complete it by <strong>21 August</strong>.</p>
 
-  <p><strong>Pre-course Questionnaire:</strong> Before the workshop, we would like to better understand your level of familiarity with the topics that will be covered, so that we can adapt the content and the time dedicated to each topic, making the workshop more suitable for participants' needs. For this purpose, we have prepared this questionnaire: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Please complete the questionnaire before the start of the course.</p>
-
-  <p><strong>Practical Information:</strong> The course will take place at INPO, at the address described <a href="#where">here</a>. INPO provides free on-site parking. For accommodation suggestions, please refer to the <a href="/hotels/">Hotel suggestions</a> page.</p>
+  <p><strong>PRACTICAL INFORMATION:</strong> We have prepared a <a href="https://drive.google.com/file/d/1YkMUhLZBoijxyFzA2qSbfOVMA-YLdhXZ/view?usp=drive_link"><strong>welcome document</strong></a> for all in-person participants, with information about the course, logistics, transport, meals, hotels, and other important guidance. Please read this document carefully before the course begins.</p>
 </div>
 
 <h3 id="requirements-online">REQUIREMENTS: ONLINE PARTICIPANTS</h3>
 
-<p id="requirements">
-  Online participants will use their own computers throughout the course. They will need to install the tools described in the setup material in advance and ensure a stable internet connection. To support this process, setup support sessions will be held before the start of the course. A computer with at least an Intel Core i5 processor (or equivalent) with 8 cores, 16 GB of RAM (32 GB recommended for working with larger datasets), and approximately 35 GB of available storage is recommended.
-</p>
-
 <div class="alert" style="background-color: #e7f3fe; border-color: #b3d9ff; color: #003366;">
-  <h4><strong>Important Information for Online Participants</strong></h4>
-
-  <p><strong>Setup Material:</strong> The setup material is available at <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. It contains instructions for Windows, Linux, and macOS, including Python installation, example dataset downloads, and installation verification.</p>
+  <p>
+    <strong>Online participants will use their own computers throughout the course. They must install the tools described in the setup material in advance and ensure a stable internet connection.</strong>
+  </p>
+  <p><strong>MINIMUM SPECIFICATIONS:</strong> To ensure a good course experience, we recommend that online participants use a computer with at least an Intel Core i5 processor (or equivalent) with 8 cores, 16 GB of RAM (32 GB recommended for larger datasets), and approximately 35 GB of available storage.</p>
+  <p><strong>SETUP MATERIAL:</strong> The setup material is available at <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. It contains instructions for Windows, Linux, and macOS, including Python installation, example dataset downloads, and installation verification. You should begin the course (<strong>01 September, at 9:00 AM</strong>) with your local environment configured and tested and the example datasets downloaded.</p>
 
   <p><strong>Introductory Material:</strong> The <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> material also includes introductory content on:</p>
 
@@ -221,7 +213,7 @@ Modify the block below if there are any special requirements.
     <li>How to work with multidimensional files in Python (using xarray).</li>
   </ul>
 
-  <p>We highly recommend that participants read this material before the course to align their prior knowledge and allow everyone to make the most of the workshop.</p>
+  <p>We highly recommend that online participants read this introductory material before the course to align their prior knowledge and allow everyone to make the most of the workshop.</p>
 
   <p><strong>Setup Support Sessions:</strong> Three online sessions will be held to assist participants with configuring their environment. During these sessions, we will provide a brief introduction to the course, demonstrate the installation process, and be available to help resolve any issues.</p>
 
@@ -236,13 +228,9 @@ Modify the block below if there are any special requirements.
     <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=89910997456">Session link</a></li>
   </ul>
 
-  <p><strong>The Meeting ID and Passcode information for these sessions has already been sent to participants.</strong></p>
+  <p>The Meeting ID and Passcode information for these sessions has already been sent to participants. The sessions are optional, and participants may attend whichever session is most convenient.</p>
 
-  <p>The sessions are optional, and participants may attend whichever session is most convenient.</p>
-
-  <p><strong>Requirement for the Course Day:</strong> You should start the course (<strong>01 September, at 9:00 AM</strong>) with your local environment configured and the example datasets downloaded.</p>
-
-  <p><strong>Pre-course Questionnaire:</strong> Before the workshop, we would like to better understand your level of familiarity with the topics that will be covered, so that we can adapt the content and the time dedicated to each topic, making the workshop more suitable for participants' needs. For this purpose, we have prepared this questionnaire: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Please complete the questionnaire before the start of the course.</p>
+  <p><strong>PRE-COURSE QUESTIONNAIRE:</strong> Before the workshop, we would like to better understand your familiarity with the topics to be covered so that we can adapt the content and the time dedicated to each topic, making the workshop more suitable for participants' needs. The questionnaire also includes practical questions about course organization, such as consent for photography and image use. We have therefore prepared this questionnaire: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Please complete it by <strong>21 August</strong>.</p>
 
 </div>
 
@@ -251,6 +239,17 @@ CONTACT EMAIL ADDRESS
 
 Display the contact email address set in the configuration file.
 {% endcomment %}
+
+<h3 id="setup-online">NOTE FOR ONLINE PARTICIPANTS</h3>
+<p>
+  We would like to be transparent about the course format.
+  <br>
+  Since the in-person activities will involve substantial interaction, exercises, and individual support, we unfortunately cannot provide the same level of real-time assistance to remote participants.
+  <br>
+  Even so, we will do our best to include online participants in all activities. I will do extensive live coding during the course, explaining each development step, and will make every effort to answer questions live. However, I may not be able to answer online questions during the course, especially if many questions arise simultaneously.
+  <br>
+  We will also be available before the course, during the setup sessions, and after the course to help online participants whenever possible. Our goal is for everyone to follow the content and make the most of the experience.
+</p>
 
 <h3 id="registration">REGISTRATION</h3>
 <p id="registration" style="color: red;">
@@ -281,56 +280,7 @@ Display the contact email address set in the configuration file.
 </p>
 
 
-<h3 id="roles">THE CARPENTRIES</h3>
-<p id="roles">
-  <strong><a href="https://carpentries.org">The Carpentries</a></strong> is a project that includes a community of instructors, helpers, maintainers, and others. Each of these roles has specific responsibilities to ensure the workshop is a positive experience for all participants.
-  </p>
-<p id="roles">
-  To learn more about workshop roles (who will do what), see
-  <a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">our Workshop FAQ</a>.
-</p>
-
-{% comment %}
-ACCESSIBILITY
-
-Modify the block below if there are any barriers to accessibility or
-special instructions.
-{% endcomment %}
-
-<h3 id="accessibility">ACCESSIBILITY</h3>
-<p id="accessibility">
-  We are committed to making this course accessible to everyone.
-</p>
-<p>We are dedicated to providing a positive and accessible learning environment for everyone.
-  We do not require participants to provide documentation of disabilities or disclose any unnecessary personal information.
-  However, we want to help create an inclusive and accessible experience for all participants.
-  We encourage you to share any information that may be helpful for making your Carpentries experience accessible.
-</p>
-
 <hr/>
-
-{% comment %}
-Collaborative Notes
-
-If you want to use an Etherpad, go to
-
-https://pad.carpentries.org/YYYY-MM-DD-site
-
-where 'YYYY-MM-DD-site' is the identifier for your workshop,
-e.g., '2015-06-10-esu'.
-
-Note we also have a CodiMD (the open-source version of HackMD)
-available at https://codimd.carpentries.org
-{% endcomment %}
-{% if page.collaborative_notes %}
-
-<h2 id="collaborative_notes">Collaborative Notes</h2>
-
-<p>
-We will use this <a href="{{ page.collaborative_notes }}">collaborative document</a> for chatting, taking notes, and sharing URLs and bits of code.
-</p>
-<hr/>
-{% endif %}
 
 {% comment %}
 SCHEDULE
@@ -379,37 +329,32 @@ The material to be taught in this workshop is being piloted and a precise schedu
 
 <hr/>
 
-{% comment %}
-SETUP
+<h3 id="image-use">IMAGE USE</h3>
+<p id="image-use">Photos and other records of activities may be taken during the course.</p>
+<p>These images may be used to publicize and document the course institutionally, including in reports, websites, social media, and presentations.</p>
 
-Delete irrelevant sections from the setup instructions. Each
-section is inside a 'div' without any classes to make the beginning
-and end easier to find.
+<h3 id="accessibility">ACCESSIBILITY</h3>
+<p id="accessibility">
+  We are committed to making this course accessible to everyone.
+</p>
+<p>We are dedicated to providing a positive and accessible learning environment for everyone.
+  We do not require participants to provide documentation of disabilities or disclose any unnecessary personal information.
+  However, we want to help create an inclusive and accessible experience for all participants.
+  We encourage you to share any information that may be helpful for making your Carpentries experience accessible.
+</p>
 
-This is the other place where people frequently make mistakes, so
-please preview your site before committing, and make sure to run
-'tools/check' as well.
+<h3 id="roles">THE CARPENTRIES</h3>
+<p id="roles">
+  <a href="https://carpentries.org">The Carpentries</a> project comprises a community of instructors, helpers, maintainers, and others. Each of these roles has specific responsibilities to ensure the course is a positive experience for all participants.
+</p>
+<p id="roles">
+  To learn more about course roles (who will do what), see
+  <a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">our Workshop FAQ</a>.
+</p>
+
+{% comment%}
+CODE OF CONDUCT
 {% endcomment %}
-<h3 id="setup">SETUP</h3>
-
-<p>
-  For in-person participants, it is not necessary to install any specific software locally, as all the required setup for the course will be carried out in a cloud environment. However, participants must <strong>bring a laptop with internet access</strong>. They must also complete the initial setup for accessing their JASMIN account before the start of the course. More information about creating a JASMIN account will be sent by email by August 21.
-</p>
-<p>
-  For online participants, it will be necessary to install some development tools in advance, as well as ensure a stable internet connection. The setup materials are available at this link: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>.
-  To ensure that everyone is prepared, we will hold <strong>three setup sessions before the start of the course</strong>, as described <a href="#important-information-for-online-participants">here</a>. During these sessions, we will be available to guide the installation process and help resolve any issues.
-</p>
-
-<h3 id="setup-online">NOTE FOR ONLINE PARTICIPANTS</h3>
-<p>
-  We would like to be transparent about the course format.
-  <br>
-  Since the in-person sessions will involve a high level of interaction, hands-on exercises, and one-on-one support, we unfortunately will not be able to provide the same level of real-time assistance to participants attending remotely.
-  <br>
-  That said, we will do our best to include online participants throughout all course activities. I will be doing extensive live coding during the course, explaining each step of the development process, and I will make every effort to answer questions live. However, I may not be able to respond to online questions, especially if there are many questions at once.
-  <br>
-  In addition, I will also be available before the course during the setup sessions, and after the course, to help online participants whenever possible.
-</p>
 
 <h3 id="code-of-conduct">CODE OF CONDUCT</h3>
 
@@ -422,6 +367,4 @@ All participants in Carpentries activities must follow the <a href="https://docs
     <button type="button" class="btn btn-info">Report Incident</button>
   </a>
 </p>
-<hr/>
-
 <hr/>

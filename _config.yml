@@ -53,7 +53,7 @@ pilot: true
 # Most workshops don't use extra pages. More information about extra
 # pages are included in the README:
 # https://github.com/carpentries/workshop-template#creating-extra-pages
-title: "Arquiteturas Cloud-Native e Formatos Modernos de Dados para Oceanografia Operacional, Clima e Meteorologia em Escala de Múltiplos Terabytes."
+title: "Arquiteturas Cloud-Native e Formatos Modernos de Dados para Oceanografia Operacional, Clima e Meteorologia em Escala de Múltiplos Terabytes (Arq-Cloud)"
 
 #------------------------------------------------------------
 # Incubator workshop settings (only relevant for workshops teaching a lesson

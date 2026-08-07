@@ -91,9 +91,9 @@ Edit the general explanatory paragraph below if you want to change
 the pitch.
 {% endcomment %}
 
-<h3 id="about-this-workshop">SOBRE ESTE CURSO</h3>
+<h3 id="about-this-workshop">SOBRE O CURSO <strong>Arq-Cloud</strong></h3>
 <p id="about-this-workshop">
-  Este curso aborda o workflow completo para modernização de dados científicos n-dimensionais utilizados em oceanografia, clima e meteorologia.
+  O curso <strong>Arq-Cloud</strong> aborda o workflow completo para modernização de dados científicos n-dimensionais utilizados em oceanografia, clima e meteorologia.
   Os participantes aprenderão como migrar dados de formatos tradicionais, como NetCDF, para formatos cloud-native como Zarr e VirtualiZarr,
   permitindo acesso eficiente e escalável a dados em escala de múltiplos terabytes.
   O curso cobre todo o pipeline de dados, incluindo estratégias de armazenamento em object storage,
@@ -112,9 +112,7 @@ the pitch.
 <p id="who-can-attend">
   Este curso é destinado a pesquisadores, cientistas de dados e engenheiros que trabalham com dados de oceanografia, clima, meteorologia ou outras áreas relacionadas.
 
-
 É especialmente relevante para quem precisa lidar com grandes volumes de dados (gigabytes a terabytes) e deseja modernizar seus fluxos de trabalho utilizando tecnologias cloud-native.
-
 
 O curso é aberto a participantes de diferentes instituições, sujeito à disponibilidade de vagas.
 
@@ -195,59 +193,52 @@ Modify the block below if there are any special requirements.
 
 <h3 id="requirements-presencial">REQUISITOS: PARTICIPANTES PRESENCIAIS</h3>
 
-
-<p id="requirements">
-  Os participantes devem <strong>trazer um laptop com acesso à internet</strong>.
-  Toda a configuração necessária para o curso será feita em um ambiente de nuvem, portanto, não é necessário instalar software específico localmente.
-</p>
-
-
 <div class="alert" style="background-color: #e7f3fe; border-color: #b3d9ff; color: #003366;">
-  <h4><strong>Informações Importantes para Participantes Presenciais</strong></h4>
+
+  <p><strong>
+    Os participantes devem trazer um laptop com acesso à internet.
+    Toda a configuração necessária para o curso será feita em um ambiente de nuvem, portanto, não é necessário instalar software específico localmente.
+  </strong></p>
 
   <p>Durante o curso, serão utilizados os serviços e recursos computacionais da <a href="https://www.jasmin.ac.uk/">JASMIN</a>. A JASMIN é o sistema do Reino Unido que fornece recursos computacionais para análise de dados para ciências ambientais.</p>
 
-  <p><strong>Criação de Conta JASMIN:</strong> Vocês receberão até o dia <strong>21 de agosto</strong> um email com instruções para criar conta no sistema da JASMIN. É <strong>indispensável</strong> que vocês façam essa configuração antes do início do curso.</p>
+  <p><strong>CRIAÇÃO DE CONTA NA JASMIN:</strong> Vocês receberão até o dia <strong>21 de agosto</strong> um email com instruções para criar conta no sistema da JASMIN. É <strong>indispensável</strong> que vocês façam essa configuração antes do início do curso.</p>
 
-  <p><strong>Material de Setup:</strong> Preparamos um material com instruções de setup para uso nas próprias máquinas de vocês após o curso: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. Ele inclui instruções para o setup em Windows, Linux e macOS. É importante salientar que, durante o curso, os participantes presenciais deverão usar a JASMIN, pois isso facilitará o aprendizado e ajudará os instrutores a auxiliar vocês com possíveis problemas.</p>
+  <p><strong>MATERIAL DE SETUP:</strong> Preparamos um material com instruções de setup para uso nas próprias máquinas de vocês após o curso: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. Ele inclui instruções para o setup em Windows, Linux e macOS. É importante salientar que, durante o curso, os <strong>participantes presenciais deverão usar a JASMIN</strong>, pois isso facilitará o aprendizado e ajudará os instrutores a auxiliar vocês com possíveis problemas.</p>
 
-  <p><strong>Material Introdutório:</strong> Nesse material de <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a>, também foram incluídos materiais introdutórios sobre:</p>
+  <p><strong>MATERIAL INTRODUTÓRIO:</strong> Nesse material de <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a>, também foram incluídos materiais introdutórios sobre:</p>
   <ul>
     <li>Introdução ao shell (para executar comandos simples no terminal);</li>
     <li>Versionamento com Git;</li>
     <li>Como trabalhar com arquivos multidimensionais em Python (usando xarray).</li>
   </ul>
-  <p>É altamente recomendável que os participantes presenciais leiam esse material antes do curso, para alinhar os conhecimentos prévios e permitir um melhor aproveitamento de todos.</p>
+  <p>É altamente recomendável que os participantes presenciais leiam esse material introdutório antes do curso, para alinhar os conhecimentos prévios e permitir um melhor aproveitamento de todos.</p>
 
-  <p><strong>Pré-requisito para o Dia do Curso:</strong> Vocês devem chegar ao dia do curso (<strong>01 de setembro, às 9 horas da manhã</strong>) com a conta JASMIN já cadastrada e testada. Conforme informado anteriormente, instruções para essa conta serão encaminhadas até o dia 21 de agosto.</p>
+  <p><strong>QUESTIONÁRIO PRÉ-CURSO:</strong> Antes do workshop, gostaríamos de conhecer melhor o seu nível de familiaridade com os temas que serão abordados, de forma a adaptar o conteúdo e o tempo dedicado a cada tópico, tornando o workshop mais adequado às necessidades dos participantes. O questionário também inclui algumas questões práticas relacionadas à organização do curso, como possíveis restrições alimentares para os dias do evento e a autorização para registro de fotos e uso de imagem. Dessa forma, elaboramos este questionário: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Por favor, preencha o questionário até o dia <strong>21 de agosto</strong>.</p>
 
-  <p><strong>Questionário pré-curso:</strong> Antes do workshop, gostaríamos de conhecer melhor o seu nível de familiaridade com os temas que serão abordados, de forma a adaptar o conteúdo e o tempo dedicado a cada tópico, tornando o workshop mais adequado às necessidades dos participantes. Dessa forma, elaboramos este questionário: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Por favor, preencha o questionário antes do início do curso.</p>
 
-  <p><strong>Informações práticas:</strong> O curso será realizado no INPO, no endereço descrito <a href="#where">aqui</a>. O INPO dispõe de estacionamento gratuito no local. Para sugestões de hospedagem, consulte a página <a href="/hotels/">Sugestões de hotéis</a>.</p>
+  <p><strong>INFORMAÇÕES PRÁTICAS:</strong> Preparamos um <a href="https://drive.google.com/file/d/1YkMUhLZBoijxyFzA2qSbfOVMA-YLdhXZ/view?usp=drive_link"><strong>documento de boas-vindas</strong></a> para todos os participantes presenciais, com informações sobre o curso, logística, transporte, alimentação, hotéis e outras orientações importantes. Por favor, leiam atentamente esse documento antes do início do curso.</p>
 </div>
 
 <h3 id="requirements-online">REQUISITOS: PARTICIPANTES ONLINE</h3>
 
-<p id="requirements">
-  Os participantes online utilizarão seus próprios computadores durante todo o curso. Será necessário instalar previamente as ferramentas descritas no material de setup e garantir uma conexão estável com a internet. Para auxiliar nesse processo, serão realizadas sessões de apoio antes do início do curso. Recomenda-se um computador com, no mínimo, processador Intel Core i5 (ou equivalente) com 8 núcleos, 16 GB de memória RAM (32 GB recomendados para trabalhar com datasets maiores) e aproximadamente 35 GB de armazenamento disponível.
-</p>
-
 <div class="alert" style="background-color: #e7f3fe; border-color: #b3d9ff; color: #003366;">
-  <h4><strong>Informações Importantes para Participantes Online</strong></h4>
+  <p>
+    <strong>Os participantes online utilizarão seus próprios computadores durante todo o curso. Será necessário instalar previamente as ferramentas descritas no material de setup e garantir uma conexão estável com a internet.</strong>
+  </p>
+  <p><strong>CONFIGURAÇÕES MÍNIMAS:</strong> Para garantir uma boa experiência durante o curso, recomendamos que os participantes online utilizem um computador com, no mínimo, processador Intel Core i5 (ou equivalente) com 8 núcleos, 16 GB de memória RAM (32 GB recomendados para trabalhar com datasets maiores) e aproximadamente 35 GB de armazenamento disponível.</p>
+  <p><strong>MATERIAL DE SETUP:</strong> O material de setup está disponível em <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. Ele contém instruções para Windows, Linux e macOS, incluindo a instalação do Python, download dos dados de exemplo e verificação da instalação. Vocês devem iniciar o curso (<strong>01 de setembro, às 9 horas da manhã</strong>) com o ambiente local configurado, testado e os dados de exemplo baixados.</p>
 
-  <p><strong>Material de Setup:</strong> O material de setup está disponível em <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. Ele contém instruções para Windows, Linux e macOS, incluindo a instalação do Python, download dos dados de exemplo e verificação da instalação.</p>
-
-  <p><strong>Material Introdutório:</strong> O material de <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> também inclui conteúdos introdutórios sobre:</p>
+  <p><strong>MATERIAL INTRODUTÓRIO:</strong> O material de <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> também inclui conteúdos introdutórios sobre:</p>
 
   <ul>
     <li>Introdução ao shell (para executar comandos simples no terminal);</li>
     <li>Versionamento com Git;</li>
     <li>Como trabalhar com arquivos multidimensionais em Python (usando xarray).</li>
   </ul>
+  <p>É altamente recomendável que os participantes online leiam esse material introdutório antes do curso, para alinhar os conhecimentos prévios e permitir um melhor aproveitamento de todos.</p>
 
-  <p>É altamente recomendável que os participantes leiam esse material antes do curso, para alinhar os conhecimentos prévios e permitir um melhor aproveitamento de todos.</p>
-
-  <p><strong>Sessões de Apoio para o Setup:</strong> Serão realizadas três sessões online para auxiliar os participantes na configuração do ambiente. Nessas sessões, será realizada uma breve apresentação do curso, além de uma demonstração do processo de instalação. Também estaremos disponíveis durante a sessão para eventuais problemas.</p>
+  <p><strong>SESSÕES DE APOIO PARA O SETUP:</strong> Serão realizadas três sessões online para auxiliar os participantes na configuração do ambiente. Nessas sessões, será realizada uma breve apresentação do curso, além de uma demonstração do processo de instalação. Também estaremos disponíveis durante a sessão para eventuais problemas.</p>
 
   <ul>
     <li><strong>13 de agosto, das 10h às 11h</strong><br>
@@ -260,13 +251,9 @@ Modify the block below if there are any special requirements.
     <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=89910997456">Link para a sessão</a></li>
   </ul>
 
-  <p><strong>As informações sobre Meeting ID e Passcode para essas seções já foram encaminhadas aos participantes.</strong></p>
+  <p>As informações sobre Meeting ID e Passcode para essas seções já foram encaminhadas aos participantes. As sessões são opcionais e qualquer participante poderá participar daquela que for mais conveniente.</p>
 
-  <p>As sessões são opcionais e qualquer participante poderá participar daquela que for mais conveniente.</p>
-
-  <p><strong>Pré-requisito para o Dia do Curso:</strong> Vocês devem iniciar o curso (<strong>01 de setembro, às 9 horas da manhã</strong>) com o ambiente local configurado e os dados de exemplo baixados</p>
-
-  <p><strong>Questionário pré-curso:</strong> Antes do workshop, gostaríamos de conhecer melhor o seu nível de familiaridade com os temas que serão abordados, de forma a adaptar o conteúdo e o tempo dedicado a cada tópico, tornando o workshop mais adequado às necessidades dos participantes. Dessa forma, elaboramos este questionário: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Por favor, preencha o questionário antes do início do curso.</p>
+  <p><strong>QUESTIONÁRIO PRÉ-CURSO:</strong> Antes do workshop, gostaríamos de conhecer melhor o seu nível de familiaridade com os temas que serão abordados, de forma a adaptar o conteúdo e o tempo dedicado a cada tópico, tornando o workshop mais adequado às necessidades dos participantes. O questionário também inclui algumas questões práticas relacionadas à organização do curso, como a autorização para registro de fotos e uso de imagem. Dessa forma, elaboramos este questionário: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Por favor, preencha o questionário até o dia <strong>21 de agosto</strong>.</p>
 
 </div>
 
@@ -277,6 +264,20 @@ CONTACT EMAIL ADDRESS
 
 Display the contact email address set in the configuration file.
 {% endcomment %}
+
+
+
+<h3 id="setup-online">NOTA PARA PARTICIPANTES ONLINE</h3>
+<p>
+  Gostaríamos de ser transparentes quanto ao formato do curso.
+  <br>
+  Como as atividades presenciais envolverão bastante interação, exercícios e acompanhamento individual, infelizmente não conseguiremos oferecer o mesmo nível de suporte em tempo real para quem estiver participando remotamente.
+  <br>
+  Mesmo assim, faremos o possível para incluir os participantes online durante todas as atividades. Eu estarei realizando bastante live coding durante o curso, explicando cada etapa do desenvolvimento, e farei o máximo possível para responder perguntas ao vivo. Mas acredito que talvez não consiga responder a perguntas online durante o curso, especialmente se houver muitas dúvidas simultaneamente.
+  <br>
+  Cabe ressaltar que também estaremos disponíveis antes do curso, durante as sessões de configuração, e após o curso para ajudar os participantes online sempre que possível. Nosso objetivo é que todos consigam acompanhar o conteúdo e aproveitar ao máximo a experiência.
+</p>
+
 
 <h3 id="registration">INSCRIÇÕES</h3>
 <p id="registration" style="color: red;">
@@ -308,66 +309,8 @@ Display the contact email address set in the configuration file.
   para mais informações.
 </p>
 
-<h3 id="roles">THE CARPENTRIES</h3>
-<p id="roles">
-  O projeto <a href="https://carpentries.org">The Carpentries</a> compreende uma comunidade de Instrutores, ajudantes, mantenedores e outros. Cada um desses papéis tem responsabilidades específicas para garantir que o curso seja uma experiência positiva para todos os participantes.
-</p>
-<p id="roles">
-  Para aprender mais sobre os papéis nos cursos (quem fará o quê), consulte
-<a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">nossa FAQ de Cursos (em inglês)</a>.
-</p>
-
-{% comment %}
-ACCESSIBILITY
-
-
-Modify the block below if there are any barriers to accessibility or
-special instructions.
-{% endcomment %}
-
-
-<h3 id="accessibility">ACESSIBILIDADE</h3>
-<p id="accessibility">
-  Nos comprometemos a tornar este curso acessível para todos.
-</p>
-<p>Nos dedicamos a fornecer um ambiente de aprendizado positivo e acessível para todos.
-  Não exigimos que os participantes forneçam documentação de deficiências ou divulguem quaisquer informações pessoais desnecessárias.
-  No entanto, queremos ajudar a criar uma experiência inclusiva e acessível para todos os participantes.
-  Incentivamos você a compartilhar qualquer informação que possa ser útil para tornar sua experiência na Carpentries acessível.
-</p>
-
 
 <hr/>
-
-
-{% comment %}
-Collaborative Notes
-
-
-If you want to use an Etherpad, go to
-
-
-[https://pad.carpentries.org/YYYY-MM-DD-site](https://pad.carpentries.org/YYYY-MM-DD-site)
-
-
-where 'YYYY-MM-DD-site' is the identifier for your workshop,
-e.g., '2015-06-10-esu'.
-
-
-Note we also have a CodiMD (the open-source version of HackMD)
-available at [https://codimd.carpentries.org](https://codimd.carpentries.org)
-{% endcomment %}
-{% if page.collaborative_notes %}
-
-
-<h2 id="collaborative_notes">Collaborative Notes</h2>
-
-
-<p>
-We will use this <a href="{{ page.collaborative_notes }}">collaborative document</a> for chatting, taking notes, and sharing URLs and bits of code.
-</p>
-<hr/>
-{% endif %}
 
 
 {% comment %}
@@ -425,103 +368,29 @@ O material a ser ensinado neste curso está sendo pilotado e um cronograma preci
 
 <hr/>
 
+<h3 id="image-use">USO DE IMAGEM</h3>
+  <p id="image-use"> Durante o curso, poderão ser realizadas fotos e outros registros das atividades. </p> <p> Essas imagens poderão ser utilizadas para fins de divulgação e registro institucional do curso, incluindo relatórios, sites, redes sociais e apresentações.</p>
 
-{% comment %}
-SETUP
-
-
-Delete irrelevant sections from the setup instructions. Each
-section is inside a 'div' without any classes to make the beginning
-and end easier to find.
-
-
-This is the other place where people frequently make mistakes, so
-please preview your site before committing, and make sure to run
-'tools/check' as well.
-{% endcomment %}
-
-
-<h3 id="setup">SETUP</h3>
-{% comment %}
-<p>
-  To participate in a
-  {% if site.carpentry == "swc" %}
-  Software Carpentry
-  {% elsif site.carpentry == "dc" %}
-  Data Carpentry
-  {% elsif site.carpentry == "lc" %}
-  Library Carpentry
-  {% endif %}
-  workshop,
-  you will need access to software as described below.
-  In addition, you will need an up-to-date web browser.
+<h3 id="accessibility">ACESSIBILIDADE</h3>
+<p id="accessibility">
+  Nos comprometemos a tornar este curso acessível para todos.
 </p>
-<p>
-  We maintain a list of common issues that occur during installation as a reference for instructors
-  that may be useful on the
-  <a href = "{{site.swc_github}}/workshop-template/wiki/Configuration-Problems-and-Solutions">Configuration Problems and Solutions wiki page</a>.
+<p>Nos dedicamos a fornecer um ambiente de aprendizado positivo e acessível para todos.
+  Não exigimos que os participantes forneçam documentação de deficiências ou divulguem quaisquer informações pessoais desnecessárias.
+  No entanto, queremos ajudar a criar uma experiência inclusiva e acessível para todos os participantes.
+  Incentivamos você a compartilhar qualquer informação que possa ser útil para tornar sua experiência na Carpentries acessível.
 </p>
 
 
-{% comment %}
-For online workshops, the section below provides:
 
-
-- installation instructions for the Zoom client
-- recommendations for setting up Learners' workspace so they can follow along
-  the instructions and the videoconferencing
-
-
-If you do not use Zoom for your online workshop, edit the file
-`_includes/install_instructions/videoconferencing.html`
-to include the relevant installation instructions.
-{% endcomment %}
-{% if online != "false" %}
-{% include install_instructions/videoconferencing.html %}
-{% endif %}
-
-
-{% comment %}
-These are the installation instructions for the tools used
-during the workshop.
-{% endcomment %}
-
-
-{% if site.carpentry == "swc" %}
-{% include swc/setup.html %}
-{% elsif site.carpentry == "dc" %}
-{% include dc/setup.html %}
-{% elsif site.carpentry == "lc" %}
-{% include lc/setup.html %}
-{% elsif site.carpentry == "incubator" %}
-Please check the "Setup" page of
-<a href="{{site.incubator_lesson_site}}">the lesson homepage</a> for instructions to follow
-to obtain the software and data you will need to follow the lesson.
-{% endif %}
-{% endcomment %}
-
-
-<p>
-  Para participantes presenciais, não é necessário instalar nenhum software específico localmente, pois toda a configuração necessária para o curso será feita em um ambiente de nuvem. No entanto, os participantes deverão <strong>trazer um laptop com acesso à internet</strong>. Também deverão fazer todo o setup inicial do acesso à conta JASMIN antes do início do curso. Maiores informações sobre a criação da conta JASMIN serão enviadas por email até o dia 21 de agosto.
+<h3 id="roles">THE CARPENTRIES</h3>
+<p id="roles">
+  O projeto <a href="https://carpentries.org">The Carpentries</a> compreende uma comunidade de Instrutores, ajudantes, mantenedores e outros. Cada um desses papéis tem responsabilidades específicas para garantir que o curso seja uma experiência positiva para todos os participantes.
 </p>
-<p>
-  Para participantes online, será necessário instalar previamente algumas ferramentas de desenvolvimento, além de garantir uma conexão estável com a internet. O material de setup está disponibilizado neste link: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>.
-  Para garantir que todos estejam preparados, realizaremos <strong>três sessões de configuração antes do início do curso</strong> conforme descrito <a href="#informa%C3%A7%C3%B5es-importantes-para-participantes-online">aqui</a>. Nessas sessões, estaremos disponíveis para orientar a instalação e resolver eventuais problemas.
+<p id="roles">
+  Para aprender mais sobre os papéis nos cursos (quem fará o quê), consulte
+<a href="https://carpentries.org/workshop_faq/#what-are-the-roles-of-everyone-participating-in-a-workshop">nossa FAQ de Cursos (em inglês)</a>.
 </p>
-
-<h3 id="setup-online">NOTA PARA PARTICIPANTES ONLINE</h3>
-<p>
-  Gostaríamos de ser transparentes quanto ao formato do curso.
-  <br>
-  Como as atividades presenciais envolverão bastante interação, exercícios e acompanhamento individual, infelizmente não conseguiremos oferecer o mesmo nível de suporte em tempo real para quem estiver participando remotamente.
-  <br>
-  Mesmo assim, faremos o possível para incluir os participantes online durante todas as atividades. Eu estarei realizando bastante live coding durante o curso, explicando cada etapa do desenvolvimento, e farei o máximo possível para responder perguntas ao vivo. Mas acredito que talvez não consiga responder a perguntas online durante o curso, especialmente se houver muitas dúvidas simultaneamente.
-  <br>
-  Cabe ressaltar que também estaremos disponíveis antes do curso, durante as sessões de configuração, e após o curso para ajudar os participantes online sempre que possível.
-  <br>
-  Nosso objetivo é que todos consigam acompanhar o conteúdo e aproveitar ao máximo a experiência.
-</p>
-
 
 
 {% comment%}
