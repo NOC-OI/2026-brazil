@@ -241,7 +241,7 @@ Modify the block below if there are any special requirements.
   <p><strong>SESSÕES DE APOIO PARA O SETUP:</strong> Serão realizadas três sessões online para auxiliar os participantes na configuração do ambiente. Nessas sessões, será realizada uma breve apresentação do curso, além de uma demonstração do processo de instalação. Também estaremos disponíveis durante a sessão para eventuais problemas.</p>
 
   <ul>
-    <li><strong>13 de agosto, das 10h às 11h</strong><br>
+    <li><strong>14 de agosto, das 10h às 11h</strong><br>
     <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=81759412161">Link para a sessão</a></li>
 
     <li><strong>19 de agosto, das 13h às 14h</strong><br>

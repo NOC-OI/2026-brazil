@@ -218,7 +218,7 @@ Modify the block below if there are any special requirements.
   <p><strong>Setup Support Sessions:</strong> Three online sessions will be held to assist participants with configuring their environment. During these sessions, we will provide a brief introduction to the course, demonstrate the installation process, and be available to help resolve any issues.</p>
 
   <ul>
-    <li><strong>13 August, from 10:00 AM to 11:00 AM</strong><br>
+    <li><strong>14 August, from 10:00 AM to 11:00 AM</strong><br>
     <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=81759412161">Session link</a></li>
 
     <li><strong>19 August, from 1:00 PM to 2:00 PM</strong><br>
