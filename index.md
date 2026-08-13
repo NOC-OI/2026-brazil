@@ -214,6 +214,8 @@ Modify the block below if there are any special requirements.
   </ul>
   <p>É altamente recomendável que os participantes presenciais leiam esse material introdutório antes do curso, para alinhar os conhecimentos prévios e permitir um melhor aproveitamento de todos.</p>
 
+  <p><strong>SESSÕES DE APOIO PARA O SETUP:</strong> Vamos realizar três sessões online para ajudar os participantes a configurar seus ambientes. Para os participantes presenciais, <strong>como eles utilizarão o JASMIN durante o curso, essas sessões terão como foco ajudá-los a configurar seus ambientes locais para trabalhar com o material do curso após o término do mesmo</strong>. Durante essas sessões, faremos uma breve introdução ao curso, demonstraremos o processo de instalação e estaremos disponíveis para ajudar a resolver quaisquer problemas. Consulte a seção <a href="#setup-support-sessions">SESSÕES DE APOIO PARA O SETUP</a>, na parte dos requisitos para participantes online, para mais informações.</p>
+
   <p><strong>QUESTIONÁRIO PRÉ-CURSO:</strong> Antes do workshop, gostaríamos de conhecer melhor o seu nível de familiaridade com os temas que serão abordados, de forma a adaptar o conteúdo e o tempo dedicado a cada tópico, tornando o workshop mais adequado às necessidades dos participantes. O questionário também inclui algumas questões práticas relacionadas à organização do curso, como possíveis restrições alimentares para os dias do evento e a autorização para registro de fotos e uso de imagem. Dessa forma, elaboramos este questionário: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Por favor, preencha o questionário até o dia <strong>21 de agosto</strong>.</p>
 
 
@@ -238,7 +240,7 @@ Modify the block below if there are any special requirements.
   </ul>
   <p>É altamente recomendável que os participantes online leiam esse material introdutório antes do curso, para alinhar os conhecimentos prévios e permitir um melhor aproveitamento de todos.</p>
 
-  <p><strong>SESSÕES DE APOIO PARA O SETUP:</strong> Serão realizadas três sessões online para auxiliar os participantes na configuração do ambiente. Nessas sessões, será realizada uma breve apresentação do curso, além de uma demonstração do processo de instalação. Também estaremos disponíveis durante a sessão para eventuais problemas.</p>
+  <p id="setup-support-sessions"><strong>SESSÕES DE APOIO PARA O SETUP:</strong> Serão realizadas três sessões online para auxiliar os participantes na configuração do ambiente. Nessas sessões, será realizada uma breve apresentação do curso, além de uma demonstração do processo de instalação. Também estaremos disponíveis durante a sessão para eventuais problemas.</p>
 
   <ul>
     <li><strong>14 de agosto, das 10h às 11h</strong><br>

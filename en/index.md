@@ -179,17 +179,21 @@ Modify the block below if there are any special requirements.
 
   <p>During the course, we will use the computational services and resources provided by <a href="https://www.jasmin.ac.uk/">JASMIN</a>. JASMIN is the UK system that provides computing resources for data analysis in environmental sciences.</p>
 
-  <p><strong>JASMIN Account Creation:</strong> You will receive an email with instructions to create a JASMIN account by <strong>21 August</strong>. It is <strong>essential</strong> that you complete this setup before the beginning of the course.</p>
+  <p><strong>JASMIN ACCOUNT CREATION:</strong> You will receive an email with instructions to create a JASMIN account by <strong>21 August</strong>. It is <strong>essential</strong> that you complete this setup before the beginning of the course.</p>
 
-  <p><strong>Setup Material:</strong> We have prepared setup material with instructions for configuring the environment on your own machines after the course: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. It includes instructions for Windows, Linux, and macOS. Please note that, during the course, in-person participants should use JASMIN, as this will facilitate the learning process and help instructors provide support with any potential issues.</p>
+  <p><strong>SETUP MATERIAL:</strong> We have prepared setup material with instructions for configuring the environment on your own machines after the course: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. It includes instructions for Windows, Linux, and macOS. Please note that, during the course, in-person participants should use JASMIN, as this will facilitate the learning process and help instructors provide support with any potential issues.</p>
 
-  <p><strong>Introductory Material:</strong> The <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> material also includes introductory content on:</p>
+  <p><strong>INTRODUCTORY MATERIAL:</strong> The <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> material also includes introductory content on:</p>
   <ul>
     <li>Introduction to the shell (for running simple commands in the terminal);</li>
     <li>Version control with Git;</li>
     <li>How to work with multidimensional files in Python (using xarray).</li>
   </ul>
   <p>We highly recommend that in-person participants read this material before the course to align their prior knowledge and allow everyone to make the most of the workshop.</p>
+
+  <p><strong>SETUP SUPPORT SESSIONS:</strong> We are going to hold three online sessions to assist participants with configuring their environment. For in-person participants, as they are going to use JASMIN during the course, these sessions will focus on helping them set up their local environment to work with the course material after the course. During these sessions, we will provide a brief introduction to the course, demonstrate the installation process, and be available to help resolve any issues. See more information in the <a href="#setup-support-sessions">Setup Support Sessions</a> part for the online participants requirements.</p>
+
+  <p><strong>SETUP SUPPORT SESSIONS:</strong> We will hold three online sessions to assist participants in setting up their environments. For in-person participants, since they will be using JASMIN during the course, these sessions will focus on helping them configure their local environments to work with the course material after the activities conclude. During these sessions, we will provide a brief introduction to the course, demonstrate the installation process, and be available to help troubleshoot any issues. Please refer to the <a href="#setup-support-sessions">Setup Support Sessions section</a> in the requirements for online participantes for more information.</p>
 
   <p><strong>PRE-COURSE QUESTIONNAIRE:</strong> Before the workshop, we would like to better understand your familiarity with the topics to be covered so that we can adapt the content and the time dedicated to each topic, making the workshop more suitable for participants' needs. The questionnaire also includes practical questions about course organization, such as dietary restrictions during the event and consent for photography and image use. We have therefore prepared this questionnaire: <a href="https://forms.gle/DJf1WaMkb1RaukpZ7">https://forms.gle/DJf1WaMkb1RaukpZ7</a>. Please complete it by <strong>21 August</strong>.</p>
 
@@ -205,7 +209,7 @@ Modify the block below if there are any special requirements.
   <p><strong>MINIMUM SPECIFICATIONS:</strong> To ensure a good course experience, we recommend that online participants use a computer with at least an Intel Core i5 processor (or equivalent) with 8 cores, 16 GB of RAM (32 GB recommended for larger datasets), and approximately 35 GB of available storage.</p>
   <p><strong>SETUP MATERIAL:</strong> The setup material is available at <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. It contains instructions for Windows, Linux, and macOS, including Python installation, example dataset downloads, and installation verification. You should begin the course (<strong>01 September, at 9:00 AM</strong>) with your local environment configured and tested and the example datasets downloaded.</p>
 
-  <p><strong>Introductory Material:</strong> The <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> material also includes introductory content on:</p>
+  <p><strong>INTRODUCTORY MATERIAL:</strong> The <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup</a> material also includes introductory content on:</p>
 
   <ul>
     <li>Introduction to the shell (for running simple commands in the terminal);</li>
@@ -215,7 +219,7 @@ Modify the block below if there are any special requirements.
 
   <p>We highly recommend that online participants read this introductory material before the course to align their prior knowledge and allow everyone to make the most of the workshop.</p>
 
-  <p><strong>Setup Support Sessions:</strong> Three online sessions will be held to assist participants with configuring their environment. During these sessions, we will provide a brief introduction to the course, demonstrate the installation process, and be available to help resolve any issues.</p>
+  <p id="setup-support-sessions"><strong>SETUP SUPPORT SESSIONS:</strong> Three online sessions will be held to assist participants with configuring their environment. During these sessions, we will provide a brief introduction to the course, demonstrate the installation process, and be available to help resolve any issues.</p>
 
   <ul>
     <li><strong>14 August, from 10:00 AM to 11:00 AM</strong><br>
