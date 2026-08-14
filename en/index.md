@@ -221,7 +221,9 @@ Modify the block below if there are any special requirements.
 
   <ul>
     <li><strong>14 August, from 10:00 AM to 11:00 AM</strong><br>
-    <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=81759412161">Session link</a></li>
+    <a href="https://drive.google.com/file/d/1a92qn-3YSoV2W9uMaXUyWqYyyo1qrl2Q/view?usp=sharing">RECORDING LINK</a><br>
+    <a href="https://drive.google.com/file/d/1dqVcY9X7dxC7VlrpRNzJ8vfOekFgRWLK/view?usp=sharing">SLIDES LINK</a>
+    </li>
 
     <li><strong>19 August, from 1:00 PM to 2:00 PM</strong><br>
     <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=86322526726">Session link</a></li>
@@ -330,6 +332,229 @@ The material to be taught in this workshop is being piloted and a precise schedu
 {% endif %}
 
 <hr/>
+
+<section class="course-faq" aria-labelledby="faq-title">
+  <h3 id="faq-title">FREQUENTLY ASKED QUESTIONS</h3>
+  <p class="course-faq__intro">
+    Find quick answers here about participation, preparation, and how the course will run.
+  </p>
+
+  <details>
+    <summary>Do I need experience with cloud computing to follow the course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        No. The course will introduce the concepts of cloud computing and cloud-native
+        formats from the beginning. However, we recommend familiarity with Python,
+        especially functions, loops, NumPy, and xarray, as well as basic experience
+        using the terminal and working with scientific data in formats such as NetCDF
+        or GRIB.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What language will be used during the course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        Approximately 95% of the course will be taught in Portuguese, including the
+        lectures, explanations, demonstrations, and most discussions with participants.
+      </p>
+
+      <p>
+        On the third day, we will have a special session of approximately one hour with
+        presentations from professionals at UK institutions who have experience using
+        Zarr and other technologies related to cloud-native data. These presentations
+        will be delivered in English.
+      </p>
+
+      <p>
+        All course materials are written in English. This decision was made because the
+        materials will be open and reused in future editions of the course, including
+        activities aimed at the UK and European communities.
+      </p>
+
+      <p>
+        Therefore, fluency in English is not required to follow most of the course, but
+        familiarity with reading technical documentation in English is recommended.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What is the difference between in-person and online participation?</summary>
+    <div class="course-faq__answer">
+      <p>
+        In-person participants will take part in the activities at INPO in Rio de
+        Janeiro and will use JASMIN computing resources during the course. Online
+        participants will follow the course remotely via Zoom and will use their own
+        computers, with their environment configured in advance according to the setup
+        instructions provided.
+      </p>
+
+      <p>
+        The content presented will be the same for both participation formats. However,
+        because the course will include many practical activities, live coding, and
+        direct interaction with participants attending in person, the experience and
+        level of support available to online participants will be different.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How will online participation work during the course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        Online participants will follow the course live via Zoom during all three days.
+        A significant part of the course will be delivered through live coding, allowing
+        participants to follow the examples, commands, and workflows demonstrated by the
+        instructor step by step.
+      </p>
+
+      <p>
+        We would, however, like to be transparent about the format. Because the in-person
+        activities will involve considerable interaction, exercises, and individual
+        support, unfortunately we will not be able to provide online participants with
+        the same level of real-time support available to those attending in person.
+      </p>
+
+      <p>
+        Questions can be submitted through the Zoom chat and through a collaborative
+        document that will be used during the course. We will do our best to answer
+        questions from online participants, but depending on the number of questions
+        and the in-person activities taking place, some questions may not be answered
+        immediately during the session.
+      </p>
+
+      <p>
+        We will also provide support before the course through the environment setup
+        sessions, and we intend to maintain a communication channel after the course so
+        that participants can continue sharing questions and experiences.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Do I need to install any software before the course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        It depends on how you are participating. In-person participants will mainly work
+        on JASMIN during the course and will need to create their account by following
+        the instructions sent by email.
+      </p>
+
+      <p>
+        Online participants will use their own computers and therefore need to configure
+        and test their local environment in advance by following the
+        <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">setup materials</a>,
+        as well as downloading the example datasets before the first day of the course.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What should I study to prepare for the course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        We recommend reviewing the introductory material on the shell, Git, and working
+        with multidimensional data using xarray, available in the
+        <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">course preparation materials</a>.
+      </p>
+
+      <p>
+        We will also hold optional online support sessions to help participants configure
+        their environment. During these sessions, we will demonstrate the installation
+        process and will be available to help resolve any issues before the course begins.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Was the course material developed specifically for this training course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        Yes. All teaching materials were developed specifically for this course,
+        including the theoretical explanations, examples, notebooks, exercises, and
+        practical activities.
+      </p>
+
+      <p>
+        The content has been organised to progressively introduce concepts and tools
+        related to cloud-native architectures and modern formats for geoscientific data,
+        combining theoretical foundations with practical examples.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Where can I find the course materials, notebooks, and datasets?</summary>
+    <div class="course-faq__answer">
+      <p>
+        All course materials will be made openly and freely available on a dedicated
+        GitHub page. This includes presentations, notebooks, examples, code, exercises,
+        and, whenever possible, the datasets used during the activities.
+      </p>
+
+      <p>
+        The link to the materials will be shared with participants before the course
+        begins and will remain available after the course has finished.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Will the course be recorded? Will recordings be available afterwards?</summary>
+    <div class="course-faq__answer">
+      <p>
+        Unfortunately, the course will not be recorded. Recording the sessions would
+        significantly increase the complexity and logistics involved in running the
+        course, particularly for the instructor, who will be focused on delivering the
+        content, live coding, and supporting participants.
+      </p>
+
+      <p>
+        However, all materials used during the course will be made openly and freely
+        available. Participants will therefore be able to access and reuse the notebooks,
+        examples, exercises, code, and datasets used during the activities after the
+        course.
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How will communication work before, during, and after the course?</summary>
+    <div class="course-faq__answer">
+      <p>
+        <strong>Before the course:</strong> communication will take place primarily by
+        email, using the contact details provided on this page. Important information
+        about preparation, access to the course, and any updates will be sent through
+        this channel.
+      </p>
+
+      <p>
+        <strong>During the course:</strong> for online participants, communication will
+        mainly take place through Zoom and the platform's chat. We will also have an
+        editable collaborative document that participants and the instructor can use to
+        share questions, comments, links, references, and other useful information
+        throughout the course.
+      </p>
+
+      <p>
+        <strong>After the course:</strong> we intend to create a permanent communication
+        space, possibly through an email group or a Slack channel. The aim is to allow
+        participants to continue exchanging experiences, questions, materials, and
+        examples of how they are using the technologies introduced during the course.
+      </p>
+
+      <p>
+        We also intend to invite professionals and researchers from the United Kingdom
+        to participate in this space, helping to strengthen links between the Brazilian
+        and UK communities working with geoscientific data and cloud-native technologies.
+        Further details about this initiative will be provided during the course.
+      </p>
+    </div>
+  </details>
+</section>
+
 
 <h3 id="image-use">IMAGE USE</h3>
 <p id="image-use">Photos and other records of activities may be taken during the course.</p>
