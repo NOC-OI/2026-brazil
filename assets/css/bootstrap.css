@@ -4957,6 +4957,15 @@ a.label:focus {
   gap: 0.35rem;
   flex-wrap: wrap;
 }
+.people {
+  display: flex;
+  flex-direction: column;
+}
+.person-row {
+  display: flex;
+  align-items: center;
+  gap: 0rem;
+}
 
 .instructor-links {
   margin-top: -2rem;

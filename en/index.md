@@ -16,6 +16,9 @@ humantime: "9:00 - 17:30 UTC-3"
 startdate: 2026-09-01
 enddate: 2026-09-03
 instructor: ["Tobias Ferreira"]
+helper: ["Lívia Sancho", "Douglas Nehme"]
+helper_linkedin: ["https://www.linkedin.com/in/l%C3%ADvia-sancho-3ab9716b/", "https://www.linkedin.com/in/douglasnehme/"]
+helper_lattes: ["http://lattes.cnpq.br/2758426810489622", "http://lattes.cnpq.br/4340007780086463"]
 instructor_linkedin: ["https://www.linkedin.com/in/soutobias"]
 instructor_orcid: ["https://orcid.org/0000-0002-0888-9751"]
 instructor_github: ["https://github.com/soutobias"]
