@@ -204,7 +204,7 @@ Modify the block below if there are any special requirements.
 
   <p>Durante o curso, serão utilizados os serviços e recursos computacionais da <a href="https://www.jasmin.ac.uk/">JASMIN</a>. A JASMIN é o sistema do Reino Unido que fornece recursos computacionais para análise de dados para ciências ambientais.</p>
 
-  <p><strong>CRIAÇÃO DE CONTA NA JASMIN:</strong> Vocês receberão até o dia <strong>21 de agosto</strong> um email com instruções para criar conta no sistema da JASMIN. É <strong>indispensável</strong> que vocês façam essa configuração antes do início do curso.</p>
+  <p><strong>CRIAÇÃO DE CONTA NA JASMIN:</strong> Você receberam em <strong>21 e em 24 de agosto</strong> instruções para criação de conta no sistema da JASMIN. É <strong>indispensável</strong> que vocês façam essa configuração antes do início do curso.</p>
 
   <p><strong>MATERIAL DE SETUP:</strong> Preparamos um material com instruções de setup para uso nas próprias máquinas de vocês após o curso: <a href="https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/">https://noc-oi.github.io/prep-work-cloud-native-geoscience-course/</a>. Ele inclui instruções para o setup em Windows, Linux e macOS. É importante salientar que, durante o curso, os <strong>participantes presenciais deverão usar a JASMIN</strong>, pois isso facilitará o aprendizado e ajudará os instrutores a auxiliar vocês com possíveis problemas.</p>
 
@@ -247,11 +247,13 @@ Modify the block below if there are any special requirements.
   <ul>
     <li><strong>14 de agosto, das 10h às 11h</strong><br>
     <a href="https://drive.google.com/file/d/1a92qn-3YSoV2W9uMaXUyWqYyyo1qrl2Q/view?usp=sharing">LINK PARA GRAVAÇÃO</a><br>
-    <a href="https://drive.google.com/file/d/1dqVcY9X7dxC7VlrpRNzJ8vfOekFgRWLK/view?usp=sharing">LINK PARA OS SLIDES</a>
+    <a href="https://drive.google.com/file/d/13ocbEIGaGix7nXLsDhpsBbc60GrDBqg3/view?usp=sharing">LINK PARA OS SLIDES</a>
     </li>
 
     <li><strong>19 de agosto, das 13h às 14h</strong><br>
-    <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=86322526726">Link para a sessão</a></li>
+    <a href="https://drive.google.com/file/d/1tWUje4nac1ww-2BBve-LfNK2OYslmnJs/view?usp=sharing">LINK PARA GRAVAÇÃO</a><br>
+    <a href="https://drive.google.com/file/d/13ocbEIGaGix7nXLsDhpsBbc60GrDBqg3/view?usp=sharing">LINK PARA OS SLIDES</a>
+    </li>
 
     <li><strong>28 de agosto, das 9h às 10h</strong><br>
     <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=89910997456">Link para a sessão</a></li>
