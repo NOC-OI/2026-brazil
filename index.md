@@ -256,7 +256,9 @@ Modify the block below if there are any special requirements.
     </li>
 
     <li><strong>28 de agosto, das 9h às 10h</strong><br>
-    <a href="https://noc-ac-uk.zoom.us/j/4137492532?pwd=21kpCp2gYaFLJyXJVuQLnbtcr0jy4B.1&omn=89910997456">Link para a sessão</a></li>
+    <a href="https://drive.google.com/file/d/1WqK7OxzJpBbKKo0BvlLddyojdGJhlKcr/view?usp=sharing">LINK PARA GRAVAÇÃO</a><br>
+    <a href="https://drive.google.com/file/d/13ocbEIGaGix7nXLsDhpsBbc60GrDBqg3/view?usp=sharing">LINK PARA OS SLIDES</a>
+    </li>
   </ul>
 
   <p>As informações sobre Meeting ID e Passcode para essas seções já foram encaminhadas aos participantes. As sessões são opcionais e qualquer participante poderá participar daquela que for mais conveniente.</p>
