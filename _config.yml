@@ -111,7 +111,7 @@ cc_by_human: "https://creativecommons.org/licenses/by/4.0/"
 
 # Surveys.
 pre_survey: "https://forms.gle/DJf1WaMkb1RaukpZ7"
-post_survey: "/"
+post_survey: "https://forms.gle/GauGx7rUknrFts7RA"
 
 # Start time in minutes (0 to be clock-independent, 540 to show a start at 09:00 am).
 start_time: 0
