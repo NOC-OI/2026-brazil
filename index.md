@@ -637,11 +637,4 @@ CODE OF CONDUCT
 <p>
 Todos os participantes das atividades da Carpentries devem seguir o <a href="https://docs.carpentries.org/policies/coc/">Código de Conduta</a>. Este documento também descreve como relatar um incidente, se necessário.
 </p>
-
-
-<p class="text-center">
-  <a href="https://goo.gl/forms/KoUfO53Za3apOuOK2">
-    <button type="button" class="btn btn-info">Reportar Incidente</button>
-  </a>
-</p>
 <hr/>
